@@ -1,14 +1,18 @@
-import Countris from'./compronets/countrish/countris'
+
 import './App.css'
+import Countries from './compronets/countrish/countries'
+
+
+
+
+
 
 function App() {
- 
-
-  return (
+ return (
     <>
-      
-
-      <Countris></Countris>
+  <Countries>
+    
+  </Countries>
       
     </>
   )
